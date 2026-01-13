@@ -1,0 +1,50 @@
+# Build artifacts
+build/
+lib/
+bin/
+*.o
+*.a
+*.so
+*.so.*
+
+# Test binaries
+tests/test_basic
+tests/test_*
+!tests/test_*.c
+
+# Coverage data
+*.gcda
+*.gcno
+*.gcov
+coverage_html/
+*.info
+
+# Fuzzing data
+fuzz/findings/
+fuzz/fuzz_klv_parser
+fuzz/findings_ai/
+fuzz/fuzz_ai_guided
+fuzz/feedback.json
+
+# Performance data
+perf/benchmark
+perf/current.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
